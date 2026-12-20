@@ -4,9 +4,7 @@
 # 💫 About Me
 👨‍💻​ I’m a game developer.<br>
 🚀​ Founder of Gaucho Forge.<br>
-🌎​ I'm from Tandil, Argentina.<br>
 🎓 I learned programming through self-study and practice.<br>
-🫶​ I create educational content about game development on my YouTube channel, Darkalar.<br>
 ⚔️​ My favorite game is Dark Souls.<br>
 🎮 Playing games allows me to analyze their design and mechanics, which helps me improve my own development skills.
 
@@ -21,5 +19,4 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/darkalardev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg)](https://linkedin.com/in/agustinadducci) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@darkalardev)
 
 # 🤝 Portfolio & Support
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://darkalar.dev/)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-%23FF5E5B.svg?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/darkalardev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gauchoforge.com/)
